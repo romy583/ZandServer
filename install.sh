@@ -1,6 +1,6 @@
 #!/bin/sh
 # zandserver for a-Shell or a-Shell mini (App Store). Paste into either and press Return:
-#   curl -fsSL https://raw.githubusercontent.com/romy583/Zand_Server/main/ashell/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/romy583/ZandServer/main/install.sh | sh
 # It installs zandserver and opens it. BRANCH below is where it downloads from.
 #
 # Puts zandserver (ashell/bin/ZandServer2.zip, checked against SHA256 below) in
@@ -25,7 +25,7 @@ SHA256=ba7f37d7d8337018188117cc6b2c8aca893c2a5d189905f575da383ed709a2dd
 VERSION=2.0.0
 BRANCH=main
 USER_NAME=romy583
-REPO_NAME=Zand_Server
+REPO_NAME=ZandServer
 FILE=ashell/bin/ZandServer2.zip
 BASES="${ZAND_BASE:-https://raw.githubusercontent.com/$USER_NAME/$REPO_NAME/$BRANCH https://cdn.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH https://fastly.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH https://gcore.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH}"
 
@@ -38,7 +38,7 @@ installed=0
 if [ "$TERM_PROGRAM" != "a-Shell" ]; then
   echo "zandserver runs in a-Shell or a-Shell mini, free on the"
   echo "App Store. Open one of them and paste this line there:"
-  echo "  curl -fsSL https://raw.githubusercontent.com/$USER_NAME/$REPO_NAME/main/ashell/install.sh | sh"
+  echo "  curl -fsSL https://raw.githubusercontent.com/$USER_NAME/$REPO_NAME/main/install.sh | sh"
   ok=0
 fi
 if [ "$ok" = 1 ]; then
