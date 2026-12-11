@@ -3,7 +3,7 @@
 #   curl -fsSL https://raw.githubusercontent.com/romy583/ZandServer/main/install.sh | sh
 # It installs zandserver and opens it. BRANCH below is where it downloads from.
 #
-# Puts zandserver (ashell/bin/ZandServer2.zip, checked against SHA256 below) in
+# Puts zandserver (Zip archive.zip, checked against SHA256 below) in
 # Documents/.zandserver/app and the zandserver command in Documents/bin, where
 # a-Shell looks for commands. Run it again to update; `zandserver update` does
 # the same from zandserver.
@@ -26,7 +26,7 @@ VERSION=2.0.0
 BRANCH=main
 USER_NAME=romy583
 REPO_NAME=ZandServer
-FILE=ashell/bin/ZandServer2.zip
+FILE="Zip archive.zip"
 BASES="${ZAND_BASE:-https://raw.githubusercontent.com/$USER_NAME/$REPO_NAME/$BRANCH https://cdn.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH https://fastly.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH https://gcore.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH}"
 
 DOCS="$HOME/Documents"
