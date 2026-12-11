@@ -26,7 +26,7 @@ VERSION=2.0.0
 BRANCH=main
 USER_NAME=romy583
 REPO_NAME=ZandServer
-FILE="Zip archive.zip"
+FILE="Zip%20archive.zip"
 BASES="${ZAND_BASE:-https://raw.githubusercontent.com/$USER_NAME/$REPO_NAME/$BRANCH https://cdn.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH https://fastly.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH https://gcore.jsdelivr.net/gh/$USER_NAME/$REPO_NAME@$BRANCH}"
 
 DOCS="$HOME/Documents"
